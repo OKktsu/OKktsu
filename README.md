@@ -1,14 +1,18 @@
 ## Marcelo Luan
 
-Desenvolvedor **Full Stack Júnior** em Curitiba. Construo APIs em **C# / ASP.NET Core** com **PostgreSQL** e telas em **Angular**. Trabalho com .NET e Angular desde fevereiro de 2025 e estou terminando Análise e Desenvolvimento de Sistemas na PUCPR.
+Desenvolvedor **Full Stack** em Curitiba, com foco em back-end **.NET**. Trabalho com C# e Angular desde fevereiro de 2025 e estou terminando Análise e Desenvolvimento de Sistemas na PUCPR.
 
-**Uso no dia a dia:** C#, ASP.NET Core, Entity Framework Core, SQL Server, PostgreSQL, Angular, TypeScript, Docker, Azure DevOps
+**[Portfólio](https://portifolio-two-delta-16.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/marcelo-luan/)**
+
+**Uso no dia a dia:** C#, ASP.NET Core, Entity Framework Core, SQL Server, PostgreSQL, MongoDB, RabbitMQ, Angular, TypeScript, Docker e Azure DevOps
 
 ### Projetos
-- [**MenuBuilderBack**](https://github.com/OKktsu/MenuBuilderBack): API em ASP.NET Core (.NET 10) para cardápios digitais por QR Code. JWT, permissões por cargo, EF Core com PostgreSQL, rate limiting, testes com xUnit e deploy com GitHub Actions. Painel em Angular: [MenuBuilderFront](https://github.com/OKktsu/MenuBuilderFront) ([demo](https://menu-builder-front.vercel.app/login)).
-- [**DecideAi**](https://github.com/OKktsu/DecideAi): votação de apresentações em ASP.NET Core, com ranking ao vivo por Server-Sent Events e QR Code.
-- [**AgendaPro**](https://github.com/OKktsu/AgendaPro): agendamento para várias empresas com PostgreSQL, Redis, filas e testes de integração.
-- [**Mensagens**](https://github.com/OKktsu/Mensagens): chat em tempo real com Socket.IO, JWT e PostgreSQL ([demo](https://frontend-beta-kohl-59.vercel.app/)).
 
-### Contato
-[Portfólio](https://portifolio-two-delta-16.vercel.app) · [LinkedIn](https://www.linkedin.com/in/marcelo-luan/)
+| Projeto | O que tem de interessante | Tecnologias |
+|---|---|---|
+| **MenuBuilder**<br>[API](https://github.com/OKktsu/MenuBuilderBack) · [Painel](https://github.com/OKktsu/MenuBuilderFront) · [Demo](https://portifolio-two-delta-16.vercel.app/projeto/menubuilder.html) | Cardápio digital por QR Code, com permissões por cargo e rota pública só de leitura | C#, ASP.NET Core, PostgreSQL, Angular |
+| **AgendaPro**<br>[Código](https://github.com/OKktsu/AgendaPro) · [Demo](https://portifolio-two-delta-16.vercel.app/projeto/agendapro.html) | O banco recusa duas reservas no mesmo horário, mesmo que cheguem juntas | TypeScript, Fastify, React, PostgreSQL, Redis |
+| **Separador de instrumentos**<br>[Código](https://github.com/OKktsu/separador-de-instrumentos) · [Demo](https://okktsu.github.io/separador-de-instrumentos/) | Separa uma música em sete canais com IA e abre em uma mesa de som | Python, FastAPI, PyTorch |
+| **Mensagens**<br>[Código](https://github.com/OKktsu/Mensagens) · [Demo](https://portifolio-two-delta-16.vercel.app/projeto/mensagens.html) | Chat com grupos e chamadas de vídeo de um navegador ao outro | Node.js, Socket.IO, WebRTC, React |
+
+Também fiz o [DecideAi](https://github.com/OKktsu/DecideA-), uma votação de apresentações em ASP.NET Core com ranking ao vivo.
