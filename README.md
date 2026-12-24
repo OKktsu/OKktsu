@@ -15,4 +15,12 @@ Desenvolvedor **Full Stack** em Curitiba, com foco em back-end **.NET**. Trabalh
 | **Separador de instrumentos**<br>[Código](https://github.com/OKktsu/separador-de-instrumentos) · [Demo](https://okktsu.github.io/separador-de-instrumentos/) | Separa uma música em sete canais com IA e abre em uma mesa de som | Python, FastAPI, PyTorch |
 | **Mensagens**<br>[Código](https://github.com/OKktsu/Mensagens) · [Demo](https://portifolio-two-delta-16.vercel.app/projeto/mensagens.html) | Chat com grupos e chamadas de vídeo de um navegador ao outro | Node.js, Socket.IO, WebRTC, React |
 
+### Como uso IA
+
+- **No produto:** o Separador de instrumentos usa modelos abertos para dividir a música, com fila e worker em volta deles.
+- **Para construir:** trabalho com o Claude Code. Eu defino o que fazer, testo, peço mudanças e decido o que vai ao ar.
+- **Para testar:** um agente explorou o Mensagens sem nenhuma explicação, e a interface foi [revisada depois disso](https://github.com/OKktsu/Mensagens/pull/3).
+
+### Outros
+
 Também fiz o [DecideAi](https://github.com/OKktsu/DecideA-), uma votação de apresentações em ASP.NET Core com ranking ao vivo.
