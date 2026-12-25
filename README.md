@@ -1,6 +1,6 @@
 ## Marcelo Luan
 
-Desenvolvedor **Full Stack** em Curitiba, com foco em back-end **.NET**. Trabalho com C# e Angular desde fevereiro de 2025 e estou terminando Análise e Desenvolvimento de Sistemas na PUCPR.
+Desenvolvedor **Full Stack** em Curitiba, com foco em back-end **.NET**. Trabalho com C# e Angular desde fevereiro de 2025 e estou terminando Análise e Desenvolvimento de Sistemas na PUCPR. Uso agentes de IA para construir, testar e revisar software.
 
 **[Portfólio](https://portifolio-two-delta-16.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/marcelo-luan/)**
 
