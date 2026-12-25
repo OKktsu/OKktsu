@@ -1,18 +1,58 @@
-## Marcelo Luan
+<a href="https://portifolio-two-delta-16.vercel.app">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/nome-parado.svg">
+    <img src="assets/nome.svg" width="100%" alt="Marcelo Luan">
+  </picture>
+</a>
 
-Desenvolvedor **Full Stack** em Curitiba, com foco em back-end **.NET**. Trabalho com C# e Angular desde fevereiro de 2025 e estou terminando Análise e Desenvolvimento de Sistemas na PUCPR. Uso agentes de IA para construir, testar e revisar software.
+### Desenvolvedor full stack em Curitiba, com foco em back-end
 
-**[Portfólio](https://portifolio-two-delta-16.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/marcelo-luan/)**
+Trabalho na manutenção e evolução de sistemas, do entendimento do problema aos testes e à entrega. Agentes de IA fazem parte da minha rotina, no apoio à implementação, à investigação de problemas e à revisão de código.
 
-**Uso no dia a dia:** C#, ASP.NET Core, Entity Framework Core, SQL Server, PostgreSQL, MongoDB, RabbitMQ, Angular, TypeScript, Docker e Azure DevOps
+Fora do trabalho, estudo segurança, testes automatizados e inteligência artificial em projetos próprios.
 
-### Projetos
+**[Portfólio](https://portifolio-two-delta-16.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/marcelo-luan/)** · **[Currículo](https://portifolio-two-delta-16.vercel.app/curriculo-marcelo-luan.pdf)** · **[E-mail](mailto:marcelo.luan.dev@gmail.com)**
 
-| Projeto | O que tem de interessante | Tecnologias |
-|---|---|---|
-| **MenuBuilder**<br>[API](https://github.com/OKktsu/MenuBuilderBack) · [Painel](https://github.com/OKktsu/MenuBuilderFront) · [Demo](https://portifolio-two-delta-16.vercel.app/projeto/menubuilder.html) | Cardápio digital por QR Code, com permissões por cargo e rota pública só de leitura | C#, ASP.NET Core, PostgreSQL, Angular |
-| **AgendaPro**<br>[Código](https://github.com/OKktsu/AgendaPro) · [Demo](https://portifolio-two-delta-16.vercel.app/projeto/agendapro.html) | O banco recusa duas reservas no mesmo horário, mesmo que cheguem juntas | TypeScript, Fastify, React, PostgreSQL, Redis |
-| **Separador de instrumentos**<br>[Código](https://github.com/OKktsu/separador-de-instrumentos) · [Demo](https://okktsu.github.io/separador-de-instrumentos/) | Separa uma música em sete canais com IA e abre em uma mesa de som | Python, FastAPI, PyTorch |
-| **Mensagens**<br>[Código](https://github.com/OKktsu/Mensagens) · [Demo](https://portifolio-two-delta-16.vercel.app/projeto/mensagens.html) | Chat com grupos e chamadas de vídeo de um navegador ao outro | Node.js, Socket.IO, WebRTC, React |
+## Projetos
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://portifolio-two-delta-16.vercel.app/projeto/menubuilder.html"><img src="assets/menubuilder.webp" width="100%" alt="MenuBuilder: painel de edição do cardápio ao lado da página que o cliente vê"></a>
+      <p>Cardápio digital por QR Code, com permissões por cargo e página pública para o cliente.</p>
+      <p><sub>C#, ASP.NET Core, PostgreSQL, Angular</sub></p>
+      <p><a href="https://portifolio-two-delta-16.vercel.app/projeto/menubuilder.html"><b>Demonstração</b></a> · <a href="https://github.com/OKktsu/MenuBuilderBack">API</a> · <a href="https://github.com/OKktsu/MenuBuilderFront">Painel</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://portifolio-two-delta-16.vercel.app/projeto/agendapro.html"><img src="assets/agendapro.webp" width="100%" alt="AgendaPro: agenda do dia com os horários de cada profissional"></a>
+      <p>Agendamento para negócios de serviços. O banco recusa duas reservas no mesmo horário.</p>
+      <p><sub>TypeScript, Fastify, React, PostgreSQL, Redis</sub></p>
+      <p><a href="https://portifolio-two-delta-16.vercel.app/projeto/agendapro.html"><b>Demonstração</b></a> · <a href="https://github.com/OKktsu/AgendaPro">Código</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://okktsu.github.io/separador-de-instrumentos/"><img src="assets/separador.webp" width="100%" alt="Separador de instrumentos: mesa de som com um canal para cada instrumento"></a>
+      <p>Separa uma música em sete canais com IA e abre o resultado em uma mesa de som.</p>
+      <p><sub>Python, FastAPI, PyTorch</sub></p>
+      <p><a href="https://okktsu.github.io/separador-de-instrumentos/"><b>Demonstração</b></a> · <a href="https://github.com/OKktsu/separador-de-instrumentos">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://portifolio-two-delta-16.vercel.app/projeto/mensagens.html"><img src="assets/mensagens.webp" width="100%" alt="Mensagens: conversa de um grupo que combina uma viagem"></a>
+      <p>Chat com grupos, arquivos, mensagens de voz e chamadas de vídeo pelo navegador.</p>
+      <p><sub>Node.js, Socket.IO, WebRTC, React</sub></p>
+      <p><a href="https://portifolio-two-delta-16.vercel.app/projeto/mensagens.html"><b>Demonstração</b></a> · <a href="https://github.com/OKktsu/Mensagens">Código</a></p>
+    </td>
+  </tr>
+</table>
 
 Também fiz o [DecideAi](https://github.com/OKktsu/DecideA-), uma votação de apresentações em ASP.NET Core com ranking ao vivo.
+
+## Tecnologias
+
+| Área | Tecnologias |
+|---|---|
+| **Back-end** | C#, .NET, ASP.NET Core, Entity Framework Core, Node.js, Python |
+| **Front-end** | Angular, TypeScript, React |
+| **Dados e mensageria** | SQL Server, PostgreSQL, MongoDB, Redis, RabbitMQ |
+| **Qualidade e entrega** | xUnit, Vitest, GitHub Actions, Docker, Azure DevOps |
